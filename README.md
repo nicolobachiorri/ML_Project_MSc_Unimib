@@ -108,5 +108,5 @@ Global SHAP analysis aggregated over 287 test-set observations:
 
 ## Authors
 
-**Nicolò Bachiorri · Davide Francesco Caramia · Hervé Mottaran**  
+**Nicolò Bachiorri · [Davide Francesco Caramia](https://github.com/davidecar02) · [Hervé Mottaran](https://github.com/hervemottaran)**  
 Università degli Studi di Milano-Bicocca
